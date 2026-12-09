@@ -18,7 +18,7 @@ Stack: Python, pandas, networkx, matplotlib, Jupyter.
 
 ## Contributions
 
-Group project from the IA Pau Data Challenge: the team worked on it together and shared the work. This repository is my own clean version of the challenge code. I rewrote the analysis, translated it to English, fixed the bugs listed below and analysed all 368 bypassable edges.
+Group project from the IA Pau Data Challenge: the team worked on it together and shared the work. This repository is my own clean version of the challenge code. I rewrote the analysis, translated it to English, fixed the bugs listed below and analysed all 368 bypassable edges, and rebuilt the GNN experiment (`gnn/`) with baselines and tests.
 
 ## Problem
 
@@ -73,6 +73,12 @@ These connections are in the east of Paris (Charenton branch of line 8, line 9 n
 
 Real case: `removed_interstations.csv` has 10 rows and 8 edges are actually removed. The row Saint-Marcel → Gare d'Austerlitz is the reversed duplicate of another row, and Guy Môquet – Porte de Saint-Ouen is not bypassable (the code skips it). After the removal, Concorde – Madeleine moves from the 5th to the 3rd most loaded connection.
 
+### GNN experiment
+
+A GNN that predicts shortest paths on degraded graphs was rebuilt in [`gnn/`](gnn) and compared with a static baseline and with exact BFS/Dijkstra. It improves on the static baseline for disrupted pairs (F1 0.65 against 0.56) but stays below the exact algorithm and is slower. Details, protocol and limits in [`gnn/README.md`](gnn/README.md).
+
+![GNN against baselines](images/gnn_f1.png)
+
 ## Setup and usage
 
 ```bash
@@ -119,9 +125,9 @@ jupyter notebook Main.ipynb
 - Only one edge is removed at a time: the cumulative effect of simultaneous failures is not captured.
 - The GPS file has inconsistent coordinates for some stations (for example Malesherbes), so the README shows bar charts and no geographic map.
 - With `USE_POSITIONS=True`, stations without GPS coordinates are ignored.
-- **The GNN part is not in this repository**: the trained model (226 MB) could not be recovered and the related code no longer ran. Only the dataset generation is kept.
+- **The original GNN could not be recovered** (trained model of 226 MB lost, code no longer ran). It was rebuilt from scratch in [`gnn/`](gnn); on this small graph it improves on a static baseline for disrupted pairs but stays below exact BFS/Dijkstra (see [`gnn/README.md`](gnn/README.md)).
 - Energy impact (Green AI part of the challenge, GAIA platform) is not included.
-- No automated tests: results were checked by re-running the notebook and reading the outputs.
+- No automated tests for the notebook (checked by re-running it); the `gnn/` code has 5 tests in `tests/`.
 
 ## Possible improvements
 
@@ -129,8 +135,8 @@ jupyter notebook Main.ipynb
 - **Spread passengers** over several close paths (k shortest paths) and iterate with a congestion model.
 - Add **line capacities** and measure saturation.
 - Remove **several edges at once** (iterative approach sketched in the notebook) and test station removals.
-- Rebuild the **GNN** (predict whether a node is on the shortest path) and compare it with Dijkstra in accuracy and run time.
-- Move the code out of the notebook into a Python module (`src/`) and add tests.
+- Improve the GNN of [`gnn/`](gnn) (larger training set, distance regression, static-path input).
+- Move the rest of the notebook code into a Python module.
 
 ## Data
 
