@@ -1,0 +1,6 @@
+pytest
+torch
+scipy
+networkx
+pandas
+numpy
