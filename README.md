@@ -82,7 +82,7 @@ A GNN that predicts shortest paths on degraded graphs was rebuilt in [`gnn/`](gn
 ## Setup and usage
 
 ```bash
-git clone https://github.com/Gotrone/paris-metro-resilience.git
+git clone https://github.com/pierrick-vignal/paris-metro-resilience.git
 cd paris-metro-resilience
 python -m venv .venv
 .venv\Scripts\activate        # Linux / macOS: source .venv/bin/activate
