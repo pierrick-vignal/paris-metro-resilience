@@ -61,15 +61,17 @@ def real_case_split(G, nodes, pairs, rng, D0):
     return A[None], D[None], samples, 377 - H.number_of_edges()
 
 
-def batch(As, Ds, samples, idx, max_deg):
+def batch(As, Ds, samples, idx, max_deg, D0=None):
     N = As.shape[1]
     A = torch.from_numpy(np.stack([As[samples[i][0]] for i in idx]))
-    x = torch.zeros(len(idx), N, 3)
+    x = torch.zeros(len(idx), N, 4 if D0 is not None else 3)
     y = torch.zeros(len(idx), N)
     for b, i in enumerate(idx):
         g, s, t = samples[i]
         x[b, s, 0] = 1.0
         x[b, t, 1] = 1.0
+        if D0 is not None:
+            x[b, :, 3] = torch.from_numpy(on_shortest_path(D0, s, t).astype(np.float32))
         y[b] = torch.from_numpy(on_shortest_path(Ds[g], s, t).astype(np.float32))
     x[:, :, 2] = A.sum(-1) / max_deg
     return A, x, y
@@ -91,7 +93,7 @@ def evaluate(model, As, Ds, samples, max_deg, A_static=None, D_static=None, bs=6
     preds, ys, static_preds = [], [], []
     for i in range(0, len(samples), bs):
         idx = list(range(i, min(i + bs, len(samples))))
-        A, x, y = batch(As, Ds, samples, idx, max_deg)
+        A, x, y = batch(As, Ds, samples, idx, max_deg, D_static)
         preds.append(torch.sigmoid(model(A, x)) > thr)
         ys.append(y)
         if D_static is not None:  # baseline: ignore the degradation
@@ -107,11 +109,11 @@ def evaluate(model, As, Ds, samples, max_deg, A_static=None, D_static=None, bs=6
     return out
 
 
-def timing(model, As, Ds, samples, max_deg, nodes_graphs, n=64):
+def timing(model, As, Ds, samples, max_deg, nodes_graphs, D0, n=64):
     n = min(n, len(samples))
     idx = list(range(n))
     model.eval()
-    A, x, _ = batch(As, Ds, samples, idx, max_deg)
+    A, x, _ = batch(As, Ds, samples, idx, max_deg, D0)
     t0 = time.perf_counter()
     with torch.no_grad():
         model(A, x)
@@ -152,7 +154,7 @@ def main():
     te_affected = make_split(G, nodes, a.test_graphs, a.pairs, rng, D0, affected_ratio=1.0)
     *te_real, n_removed = real_case_split(G, nodes, 200, rng, D0)
 
-    model = PathGNN(a.hidden, a.steps)
+    model = PathGNN(a.hidden, a.steps, in_dim=4)
     opt = torch.optim.Adam(model.parameters(), lr=2e-3)
     pos_weight = torch.tensor(8.0)  # shortest-path nodes are a small minority
     lossf = nn.BCEWithLogitsLoss(pos_weight=pos_weight)
@@ -166,7 +168,7 @@ def main():
         rng.shuffle(perm)
         total = 0.0
         for i in range(0, n, bs):
-            A, x, y = batch(*tr, perm[i:i + bs], max_deg)
+            A, x, y = batch(*tr, perm[i:i + bs], max_deg, D0)
             opt.zero_grad()
             loss = lossf(model(A, x), y)
             loss.backward()
@@ -179,7 +181,7 @@ def main():
     # Decision threshold chosen on a separate validation set (never on the test sets).
     best_thr, best_f1 = 0.5, -1.0
     for thr in (0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9):
-        f1 = evaluate(model, *val[:2], val[2], max_deg, thr=thr)["gnn"]["f1"]
+        f1 = evaluate(model, *val[:2], val[2], max_deg, A0, D0, thr=thr)["gnn"]["f1"]
         if f1 > best_f1:
             best_thr, best_f1 = thr, f1
     RESULTS.mkdir(exist_ok=True)
@@ -196,7 +198,7 @@ def main():
         "test_real_disruption": {"edges_removed": n_removed,
                                  **evaluate(model, *te_real[:2], te_real[2], max_deg, A0, D0, thr=best_thr)},
         "timing": timing(model, *te_random[:2], te_random[2], max_deg,
-                         [nx.from_numpy_array(A) for A in te_random[0]]),
+                         [nx.from_numpy_array(A) for A in te_random[0]], D0),
         "dijkstra_exact_match": 1.0,
     }
     RESULTS.mkdir(exist_ok=True)

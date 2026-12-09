@@ -41,10 +41,10 @@ def test_label_matches_networkx_shortest_paths():
 def test_model_output_shape_and_gradient():
     N = 12
     A = torch.from_numpy(nx.to_numpy_array(nx.cycle_graph(N), dtype=np.float32))[None]
-    x = torch.zeros(1, N, 3)
+    x = torch.zeros(1, N, 4)
     x[0, 0, 0] = 1
     x[0, 5, 1] = 1
-    model = PathGNN(hidden=8, steps=4)
+    model = PathGNN(hidden=8, steps=4, in_dim=4)
     out = model(A, x)
     assert out.shape == (1, N)
     out.sum().backward()
