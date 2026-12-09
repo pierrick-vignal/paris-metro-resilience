@@ -102,6 +102,8 @@ jupyter notebook Main.ipynb
 ├── Main.ipynb          # full analysis (with outputs)
 ├── data/               # input CSV files
 ├── results/            # files produced by the notebook
+├── gnn/                # GNN experiment, baselines and its README
+├── tests/              # tests of the gnn/ code
 ├── scripts/            # make_figures.py: regenerates the images below
 ├── images/             # figures used in this README
 ├── requirements.txt
