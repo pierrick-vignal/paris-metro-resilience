@@ -119,9 +119,9 @@ jupyter notebook Main.ipynb
 - Only one edge is removed at a time: the cumulative effect of simultaneous failures is not captured.
 - The GPS file has inconsistent coordinates for some stations (for example Malesherbes), so the README shows bar charts and no geographic map.
 - With `USE_POSITIONS=True`, stations without GPS coordinates are ignored.
-- **The GNN part is not in this repository**: the trained model (226 MB) could not be recovered and the related code no longer ran. Only the dataset generation is kept.
+- **The original GNN could not be recovered** (trained model of 226 MB lost, code no longer ran). It was rebuilt from scratch in [`gnn/`](gnn); on this small graph it does not beat exact shortest-path baselines (see [`gnn/README.md`](gnn/README.md)).
 - Energy impact (Green AI part of the challenge, GAIA platform) is not included.
-- No automated tests: results were checked by re-running the notebook and reading the outputs.
+- No automated tests for the notebook (checked by re-running it); the `gnn/` code has 5 tests in `tests/`.
 
 ## Possible improvements
 
@@ -129,8 +129,8 @@ jupyter notebook Main.ipynb
 - **Spread passengers** over several close paths (k shortest paths) and iterate with a congestion model.
 - Add **line capacities** and measure saturation.
 - Remove **several edges at once** (iterative approach sketched in the notebook) and test station removals.
-- Rebuild the **GNN** (predict whether a node is on the shortest path) and compare it with Dijkstra in accuracy and run time.
-- Move the code out of the notebook into a Python module (`src/`) and add tests.
+- Improve the GNN of [`gnn/`](gnn) (larger training set, distance regression, static-path input).
+- Move the rest of the notebook code into a Python module.
 
 ## Data
 
