@@ -1,0 +1,33 @@
+action,station_1,station_2,line,reason
+remove,Porte Dauphine,Château de Vincennes,2,first station of line 2 chained to the last station of line 1
+remove,Pont de Levallois - Bécon,Nation,3,first station of line 3 chained to the last station of line 2
+remove,Gambetta,Gallieni,3bis,first station of line 3bis chained to the last station of line 3
+remove,Porte de Clignancourt,Porte des Lilas,4,first station of line 4 chained to the last station of line 3bis
+remove,Bobigny - Pablo Picasso,Bagneux - Lucie Aubrac,5,first station of line 5 chained to the last station of line 4
+remove,Charles de Gaulle - Étoile,Place d'Italie,6,first station of line 6 chained to the last station of line 5
+remove,La Courneuve - 8 Mai 1945,Nation,7,first station of line 7 chained to the last station of line 6
+remove,Louis Blanc,Mairie d'Ivry,7bis,first station of line 7bis chained to the last station of line 7
+remove,Balard,Pré-Saint-Gervais,8,first station of line 8 chained to the last station of line 7bis
+remove,Pont de Sèvres,Pointe du Lac,9,first station of line 9 chained to the last station of line 8
+remove,Boulogne - Pont de Saint-Cloud,Mairie de Montreuil,10,first station of line 10 chained to the last station of line 9
+remove,Châtelet,Gare d'Austerlitz,11,first station of line 11 chained to the last station of line 10
+remove,Mairie d'Aubervilliers,Mairie des Lilas,12,first station of line 12 chained to the last station of line 11
+remove,Les Courtilles,Mairie d'Issy,13,first station of line 13 chained to the last station of line 12
+remove,Mairie de Saint-Ouen,Châtillon - Montrouge,14,first station of line 14 chained to the last station of line 13
+remove,Porte d'Italie,Villejuif - Louis Aragon,7,the two southern branches are chained
+add,Maison Blanche,Porte d'Italie,7,start of the Ivry branch
+remove,Saint-Denis - Université,Brochant,13,the two northern branches are chained
+add,La Fourche,Brochant,13,start of the Asnières branch
+remove,Porte d'Auteuil,Michel-Ange - Molitor,10,wrong order in the Auteuil loop
+remove,Michel-Ange - Auteuil,Chardon-Lagache,10,wrong order in the Auteuil loop
+remove,Chardon-Lagache,Église d'Auteuil,10,wrong order in the Auteuil loop
+remove,Église d'Auteuil,Mirabeau,10,wrong order in the Auteuil loop
+add,Porte d'Auteuil,Michel-Ange - Auteuil,10,wrong order in the Auteuil loop
+add,Michel-Ange - Auteuil,Église d'Auteuil,10,wrong order in the Auteuil loop
+add,Église d'Auteuil,Javel - André Citroën,10,wrong order in the Auteuil loop
+add,Boulogne - Jean Jaurès,Michel-Ange - Molitor,10,wrong order in the Auteuil loop
+add,Michel-Ange - Molitor,Chardon-Lagache,10,wrong order in the Auteuil loop
+add,Chardon-Lagache,Mirabeau,10,wrong order in the Auteuil loop
+remove,Danube,Place des Fêtes,7bis,wrong order in the Pré-Saint-Gervais loop
+add,Botzaris,Place des Fêtes,7bis,wrong order in the Pré-Saint-Gervais loop
+add,Pré-Saint-Gervais,Danube,7bis,wrong order in the Pré-Saint-Gervais loop

@@ -16,12 +16,19 @@ def load_graph(data_dir: Path = DATA_DIR) -> nx.Graph:
     """Undirected metro graph: one station = one node, one connection = one edge.
 
     Same construction as in Main.ipynb (unit weights, transfers inside a
-    station are not edges). Expected size: 307 nodes, 377 edges.
+    station are not edges), with the corrections of plan_corrections.csv.
+    Expected size: 307 nodes, 365 edges.
     """
     plan = pd.read_csv(data_dir / "plan_du_metro.csv", encoding="utf-8")
     G = nx.Graph()
     for a, b in zip(plan["de Station"], plan["vers Station"]):
         if a != b:
+            G.add_edge(a, b)
+    corrections = pd.read_csv(data_dir / "plan_corrections.csv", encoding="utf-8")
+    for action, a, b in corrections[["action", "station_1", "station_2"]].values:
+        if action == "remove":
+            G.remove_edge(a, b)
+        else:
             G.add_edge(a, b)
     return G
 

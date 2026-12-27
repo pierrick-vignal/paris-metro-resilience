@@ -27,7 +27,17 @@ t = crit.nlargest(10, "avg_diff_distance %").iloc[::-1]
 fig, ax = plt.subplots(figsize=(8, 4.2))
 ax.barh(t.removed_edge, t["avg_diff_distance %"], color="#1f3b73")
 ax.set_xlabel("Increase of the average travel distance (%)")
-ax.set_title("Top 10 critical inter-stations (368 single removals tested)")
+ax.set_title(f"Top 10 inter-stations with a detour ({len(crit)} tested)")
 fig.tight_layout()
 fig.savefig("images/critical_interstations.png", dpi=150)
+plt.close(fig)
+
+# 3. Connections without a detour
+t = pd.read_csv("results/connections_without_detour.csv").nlargest(10, "stranded_passengers").iloc[::-1]
+fig, ax = plt.subplots(figsize=(8, 4.2))
+ax.barh(t.removed_edge, t.stranded_passengers / 1000, color="#b9770e")
+ax.set_xlabel("Passengers without any path left (thousands)")
+ax.set_title("Top 10 inter-stations without a detour")
+fig.tight_layout()
+fig.savefig("images/no_detour.png", dpi=150)
 plt.close(fig)

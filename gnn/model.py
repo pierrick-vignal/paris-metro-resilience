@@ -9,9 +9,9 @@ class PathGNN(nn.Module):
     """Predicts, for a (source, target) pair, which nodes lie on a shortest path.
 
     The same message-passing step is applied `steps` times (weights shared),
-    so information can travel `steps` hops. The metro graph has diameter 29,
-    hence the default of 32 steps.
-    Input per node: [is_source, is_target, degree / max_degree] and, in v2, a fourth
+    so information can travel `steps` hops. The metro graph has diameter 34,
+    and experiment.py uses 36 steps.
+    Input per node: [is_source, is_target, degree / max_degree] and, in experiment.py, a fourth
     channel `static` = 1 if the node is on a shortest path of the INTACT network (the
     model then only has to learn the correction caused by the disruption).
     """

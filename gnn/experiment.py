@@ -1,6 +1,6 @@
 """Train and evaluate the GNN against exact baselines.
 
-Usage:  python -m gnn.experiment [--train-graphs 300] [--epochs 40] [--seed 42]
+Usage:  python -m gnn.experiment [--train-graphs 150] [--epochs 30] [--seed 42]
 """
 from __future__ import annotations
 
@@ -58,7 +58,7 @@ def real_case_split(G, nodes, pairs, rng, D0):
     A = adjacency(H, nodes)
     D = all_pairs_hops(A)
     samples = [(0, *sample_pair(D0, D, len(nodes), rng, True)) for _ in range(pairs)]
-    return A[None], D[None], samples, 377 - H.number_of_edges()
+    return A[None], D[None], samples, G.number_of_edges() - H.number_of_edges()
 
 
 def batch(As, Ds, samples, idx, max_deg, D0=None):
@@ -128,12 +128,12 @@ def timing(model, As, Ds, samples, max_deg, nodes_graphs, D0, n=64):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--train-graphs", type=int, default=300)
-    ap.add_argument("--test-graphs", type=int, default=60)
-    ap.add_argument("--pairs", type=int, default=20)
-    ap.add_argument("--epochs", type=int, default=40)
+    ap.add_argument("--train-graphs", type=int, default=150)
+    ap.add_argument("--test-graphs", type=int, default=40)
+    ap.add_argument("--pairs", type=int, default=16)
+    ap.add_argument("--epochs", type=int, default=30)
     ap.add_argument("--hidden", type=int, default=64)
-    ap.add_argument("--steps", type=int, default=32)
+    ap.add_argument("--steps", type=int, default=36)
     ap.add_argument("--seed", type=int, default=42)
     a = ap.parse_args()
 

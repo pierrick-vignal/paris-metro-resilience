@@ -1,378 +1,366 @@
 station1,station2,flow
-Châtelet,Gare de Lyon,73816
-Gare de Lyon,Reuilly - Diderot,58869
-Châtelet,Pyramides,56599
-Nation,Reuilly - Diderot,52689
-Concorde,Madeleine,49683
-Madeleine,Saint-Lazare,48163
-Madeleine,Pyramides,48034
-Pont Cardinet,Saint-Lazare,44618
-Pont Cardinet,Porte de Clichy,42152
-Charles de Gaulle - Étoile,Place d'Italie,38373
-Concorde,Invalides,35106
-Châtelet,Gare d'Austerlitz,32966
-Châtelet,Cité,31696
-Daumesnil,Michel Bizot,30743
-Cité,Saint-Michel,29341
-Michel Bizot,Porte Dorée,27911
-Odéon,Saint-Michel,27609
-Buzenval,Nation,27136
-Gare d'Austerlitz,Saint-Marcel,26581
-Anvers,Pigalle,26333
-Avron,Nation,26236
-Champs-Élysées - Clemenceau,Franklin D. Roosevelt,25487
-Bercy,Gare de Lyon,25449
-Anvers,Barbès - Rochechouart,25424
-Commerce,La Motte-Picquet - Grenelle,25264
-Blanche,Place de Clichy,25259
-Porte Dorée,Porte de Charenton,25112
-Invalides,La Tour-Maubourg,25051
-Campo-Formio,Saint-Marcel,25025
-Campo-Formio,Place d'Italie,24625
-Buzenval,Maraîchers,24559
-Alexandre Dumas,Avron,24546
-Châtelet,Hôtel de Ville,23903
-Duroc,Montparnasse - Bienvenüe,23896
-Blanche,Pigalle,23892
-Corvisart,Place d'Italie,23883
-Rue de la Pompe,Trocadéro,23735
-La Tour-Maubourg,École Militaire,23717
-Commerce,Félix Faure,23499
-Alexandre Dumas,Philippe Auguste,23188
-La Motte-Picquet - Grenelle,École Militaire,23082
-Liberté,Porte de Charenton,22415
-Philippe Auguste,Père Lachaise,22231
-Avenue Émile-Zola,La Motte-Picquet - Grenelle,22119
-Maraîchers,Porte de Montreuil,21929
-Hôtel de Ville,Rambuteau,21922
-Michel-Ange - Auteuil,Michel-Ange - Molitor,21914
-Boucicaut,Félix Faure,21904
-Gambetta,Père Lachaise,21796
-Corvisart,Glacière,21736
-Charles de Gaulle - Étoile,Kléber,21458
-La Muette,Rue de la Pompe,21333
-Place des Fêtes,Pré-Saint-Gervais,20986
-Boucicaut,Lourmel,20865
-Goncourt,République,20674
-Arts et Métiers,Rambuteau,20639
-Balard,Pré-Saint-Gervais,20347
-Balard,Lourmel,20267
-Glacière,Saint-Jacques,19962
-Charenton - Écoles,Liberté,19826
-Avenue Émile-Zola,Charles Michels,19639
-Porte de Montreuil,Robespierre,19498
-Place d'Italie,Tolbiac,19474
-Bercy,Dugommier,19454
-Boissière,Kléber,19406
-Denfert-Rochereau,Mouton-Duvernet,19266
-Charles de Gaulle - Étoile,George V,19166
-Gare de l'Est,Gare du Nord,19156
-Belleville,Goncourt,18981
-Jaurès,Laumière,18961
-Franklin D. Roosevelt,George V,18938
-La Muette,Ranelagh,18914
-Denfert-Rochereau,Saint-Jacques,18650
-Arts et Métiers,République,18524
-Barbès - Rochechouart,Château Rouge,18484
-Exelmans,Michel-Ange - Molitor,18423
-Montparnasse - Bienvenüe,Vavin,18392
+Concorde,Madeleine,117958
+Châtelet,Gare de Lyon,101944
+Châtelet,Pyramides,94094
+Madeleine,Pyramides,86413
+Concorde,Invalides,81766
+Madeleine,Saint-Lazare,73724
+Gare de Lyon,Reuilly - Diderot,64427
+Invalides,La Tour-Maubourg,53320
+Bercy,Gare de Lyon,52852
+La Tour-Maubourg,École Militaire,51668
+La Motte-Picquet - Grenelle,École Militaire,50437
+Nation,Reuilly - Diderot,48952
+Duroc,Montparnasse - Bienvenüe,46004
+Champs-Élysées - Clemenceau,Franklin D. Roosevelt,44260
+Gare de l'Est,Gare du Nord,43552
+Châtelet,Cité,41207
+Avenue Émile-Zola,La Motte-Picquet - Grenelle,41006
+Madeleine,Opéra,39399
+Cité,Saint-Michel,38978
+Avenue Émile-Zola,Charles Michels,38330
+Odéon,Saint-Michel,37398
+Invalides,Varenne,36265
+Charles Michels,Javel - André Citroën,35636
+Anvers,Pigalle,35286
+Daumesnil,Michel Bizot,35184
+Saint-François-Xavier,Varenne,34368
+Pont Cardinet,Saint-Lazare,34330
+Anvers,Barbès - Rochechouart,34237
+Duroc,Saint-François-Xavier,33037
+Blanche,Place de Clichy,32778
+Place d'Italie,Tolbiac,32439
+Champs-Élysées - Clemenceau,Concorde,32351
+Michel Bizot,Porte Dorée,32246
+Pont Cardinet,Porte de Clichy,31674
+Bercy,Quai de la Gare,31371
+Oberkampf,République,31304
+Blanche,Pigalle,31289
+Goncourt,République,30901
+Montparnasse - Bienvenüe,Vavin,29815
+Maison Blanche,Tolbiac,29605
+Porte Dorée,Porte de Charenton,29369
+Chevaleret,Quai de la Gare,29069
+Belleville,Goncourt,28532
+Barbès - Rochechouart,Château Rouge,27996
+Raspail,Vavin,27584
+Franklin D. Roosevelt,George V,27522
+Chevaleret,Nationale,27017
+Bastille,Bréguet - Sabin,26567
+Liberté,Porte de Charenton,26460
+Odéon,Saint-Germain-des-Prés,26384
+Denfert-Rochereau,Raspail,26149
+Nationale,Place d'Italie,25643
+Jaurès,Stalingrad,25608
+Charles de Gaulle - Étoile,George V,25264
+Château Rouge,Marcadet - Poissonniers,25237
+Bréguet - Sabin,Richard-Lenoir,25178
+Chaussée d'Antin - La Fayette,Le Peletier,25031
+Saint-Germain-des-Prés,Saint-Sulpice,24769
+Bastille,Gare de Lyon,24370
+Châtelet,Hôtel de Ville,24238
+Opéra,Richelieu - Drouot,24229
+Europe,Saint-Lazare,24216
+Corvisart,Place d'Italie,24181
+Montparnasse - Bienvenüe,Saint-Placide,23991
+Saint-Placide,Saint-Sulpice,23912
+Oberkampf,Richard-Lenoir,23858
+Chaussée d'Antin - La Fayette,Opéra,23773
+Gare du Nord,Stalingrad,23730
+Charenton - Écoles,Liberté,23599
+Jacques Bonsergent,République,23494
+Gare de l'Est,Jacques Bonsergent,23445
+Cadet,Le Peletier,23434
+Grands Boulevards,Richelieu - Drouot,23023
+Avron,Nation,23006
+Bastille,Quai de la Rapée,22930
+Corvisart,Glacière,22856
+Bercy,Dugommier,22717
+Hôtel de Ville,Rambuteau,22694
+Liège,Saint-Lazare,22434
+Europe,Villiers,22380
+Cadet,Poissonnière,21987
+Denfert-Rochereau,Saint-Jacques,21828
+Glacière,Saint-Jacques,21810
+Bonne-Nouvelle,Grands Boulevards,21547
+Gare de l'Est,Poissonnière,21304
+Arts et Métiers,Rambuteau,21279
+Alexandre Dumas,Avron,21230
+Barbès - Rochechouart,La Chapelle,21200
+Riquet,Stalingrad,21139
+Gaîté,Montparnasse - Bienvenüe,21104
+Bonne-Nouvelle,Strasbourg - Saint-Denis,21080
+Malesherbes,Villiers,20825
+Liège,Place de Clichy,20810
+Jaurès,Laumière,20808
+Gare d'Austerlitz,Quai de la Rapée,20706
+Charenton - Écoles,École vétérinaire de Maisons-Alfort,20697
+Daumesnil,Dugommier,20105
+Belleville,Colonel Fabien,20005
+Montgallet,Reuilly - Diderot,19837
+Montparnasse - Bienvenüe,Pasteur,19829
+République,Strasbourg - Saint-Denis,19767
+Alexandre Dumas,Philippe Auguste,19720
+La Motte-Picquet - Grenelle,Ségur,19319
+Alma - Marceau,Franklin D. Roosevelt,19123
+La Chapelle,Stalingrad,19105
+Gare d'Austerlitz,Saint-Marcel,19036
+Barbès - Rochechouart,Gare du Nord,18818
+Colonel Fabien,Jaurès,18629
+Arts et Métiers,République,18610
+Philippe Auguste,Père Lachaise,18385
+Pasteur,Volontaires,18340
+Duroc,Ségur,18333
+Crimée,Riquet,18180
+Gaîté,Pernety,18096
 Argentine,Charles de Gaulle - Étoile,18052
-Miromesnil,Saint-Lazare,18006
-Odéon,Saint-Germain-des-Prés,17973
-Liège,Saint-Lazare,17827
-Boissière,Trocadéro,17729
-La Motte-Picquet - Grenelle,Ségur,17649
-Jaurès,Stalingrad,17602
-La Courneuve - 8 Mai 1945,Nation,17527
-Madeleine,Opéra,17412
-Charenton - Écoles,École vétérinaire de Maisons-Alfort,17278
-Charles Michels,Javel - André Citroën,17105
-Croix de Chavaux,Robespierre,17013
-Invalides,Varenne,16993
-Daumesnil,Dugommier,16910
-Maison Blanche,Tolbiac,16890
-Gambetta,Pelleport,16889
-Alésia,Mouton-Duvernet,16741
-Montgallet,Reuilly - Diderot,16732
-Château Rouge,Marcadet - Poissonniers,16701
-Jasmin,Ranelagh,16672
-Belleville,Colonel Fabien,16617
-Raspail,Vavin,16531
-Saint-Germain-des-Prés,Saint-Sulpice,16500
-Duroc,Ségur,16427
-Bastille,Gare de Lyon,16365
-Laumière,Ourcq,16353
-Liège,Place de Clichy,16253
-Chaussée d'Antin - La Fayette,Le Peletier,16129
-Mairie de Clichy,Porte de Clichy,16064
-Montparnasse - Bienvenüe,Saint-Placide,16062
-Barbès - Rochechouart,La Chapelle,16030
-Denfert-Rochereau,Raspail,16022
-Pelleport,Porte des Lilas,15874
-Exelmans,Porte de Saint-Cloud,15698
-Saint-Placide,Saint-Sulpice,15689
-Oberkampf,République,15509
-Alma - Marceau,Franklin D. Roosevelt,15400
-Jasmin,Michel-Ange - Auteuil,15379
-Colonel Fabien,Jaurès,15331
+Porte de Clichy,Saint-Ouen,17998
+Laumière,Ourcq,17968
+Denfert-Rochereau,Mouton-Duvernet,17961
+Malesherbes,Wagram,17934
+Gambetta,Père Lachaise,17923
+Maisons-Alfort - Stade,École vétérinaire de Maisons-Alfort,17810
+Buzenval,Nation,17783
+Daumesnil,Montgallet,17351
+Javel - André Citroën,Église d'Auteuil,17083
+Campo-Formio,Saint-Marcel,16982
+Alma - Marceau,Iéna,16760
+Rue de la Pompe,Trocadéro,16190
+Campo-Formio,Place d'Italie,15830
+Saint-Lazare,Trinité - d'Estienne d'Orves,15806
+Javel - André Citroën,Mirabeau,15789
+Châtelet,Pont Marie,15671
+Vaugirard,Volontaires,15364
+Iéna,Trocadéro,15356
+Parmentier,République,15272
+Maison Blanche,Porte d'Italie,15263
+Exelmans,Michel-Ange - Molitor,15248
 Argentine,Porte Maillot,15175
-Fort d'Aubervilliers,La Courneuve - 8 Mai 1945,15104
-Porte de Clichy,Saint-Ouen,15007
-Croix de Chavaux,Mairie de Montreuil,14902
-Saint-François-Xavier,Varenne,14878
-La Chapelle,Stalingrad,14821
-Maisons-Alfort - Stade,École vétérinaire de Maisons-Alfort,14813
-Cadet,Le Peletier,14704
-Opéra,Richelieu - Drouot,14659
-Javel - André Citroën,Mirabeau,14535
-Alésia,Porte d'Orléans,14398
-Charles de Gaulle - Étoile,Ternes,14395
-Le Kremlin-Bicêtre,Maison Blanche,14327
-Nation,Porte de Vincennes,14303
-Gaîté,Montparnasse - Bienvenüe,14265
-Daumesnil,Montgallet,14090
-Ourcq,Porte de Pantin,14035
-Pasteur,Volontaires,13860
-Place des Fêtes,Télégraphe,13820
-Duroc,Saint-François-Xavier,13655
-Grands Boulevards,Richelieu - Drouot,13589
-Cadet,Poissonnière,13509
-Jacques Bonsergent,République,13459
-Gabriel Péri,Mairie de Clichy,13316
-Bercy,Quai de la Gare,13299
-Alma - Marceau,Iéna,13281
-Monceau,Villiers,13215
-Boulogne - Pont de Saint-Cloud,Mairie de Montreuil,13099
-Porte des Lilas,Télégraphe,13093
-Charles de Gaulle - Étoile,Victor Hugo,13093
-Saint-Lazare,Trinité - d'Estienne d'Orves,13088
-Havre - Caumartin,Saint-Lazare,13073
-Louis Blanc,Mairie d'Ivry,12965
-Marcel Sembat,Porte de Saint-Cloud,12964
-Gare de l'Est,Jacques Bonsergent,12952
-Aubervilliers - Pantin - Quatre Chemins,Fort d'Aubervilliers,12946
-Gare de l'Est,Poissonnière,12896
-Courcelles,Ternes,12867
-Chaussée d'Antin - La Fayette,Opéra,12721
-Mirabeau,Église d'Auteuil,12702
-Montparnasse - Bienvenüe,Pasteur,12689
-Mairie de Saint-Ouen,Saint-Ouen,12634
-Nationale,Place d'Italie,12633
-Iéna,Trocadéro,12551
-Mairie de Montrouge,Porte d'Orléans,12541
-Champs-Élysées - Clemenceau,Concorde,12378
-Le Kremlin-Bicêtre,Villejuif - Léo Lagrange,12343
-Châtelet,Les Halles,12336
-Bonne-Nouvelle,Grands Boulevards,12271
-Rome,Villiers,12253
-Maisons-Alfort - Les Juilliottes,Maisons-Alfort - Stade,12185
-La Fourche,Place de Clichy,12175
-Europe,Saint-Lazare,12174
-Porte de Vincennes,Saint-Mandé,12162
-Boulogne - Jean Jaurès,Boulogne - Pont de Saint-Cloud,12148
+Ourcq,Porte de Pantin,15154
+Corentin Cariou,Crimée,15128
+Marcadet - Poissonniers,Marx Dormoy,15114
+Pernety,Plaisance,15112
+Commerce,La Motte-Picquet - Grenelle,15109
+Mairie de Saint-Ouen,Saint-Ouen,15089
+La Fourche,Place de Clichy,15012
+Alésia,Mouton-Duvernet,14976
+Pereire,Wagram,14967
+Buzenval,Maraîchers,14906
+Michel-Ange - Auteuil,Église d'Auteuil,14870
+Maisons-Alfort - Les Juilliottes,Maisons-Alfort - Stade,14774
+Miromesnil,Saint-Lazare,14327
+Rome,Villiers,13962
+Notre-Dame-de-Lorette,Trinité - d'Estienne d'Orves,13883
+Belleville,Pyrénées,13872
+Châtelet,Les Halles,13733
+La Muette,Rue de la Pompe,13562
+Pont Marie,Sully - Morland,13297
+Monceau,Villiers,13249
+Chardon-Lagache,Mirabeau,13084
+Parmentier,Rue Saint-Maur,12751
+Place de Clichy,Rome,12590
+Convention,Vaugirard,12471
+Carrefour Pleyel,Mairie de Saint-Ouen,12383
+Notre-Dame-de-Lorette,Saint-Georges,12367
+Porte d'Italie,Porte de Choisy,12295
+Exelmans,Porte de Saint-Cloud,12279
+Nation,Porte de Vincennes,12234
+Plaisance,Porte de Vanves,12170
+Marx Dormoy,Porte de la Chapelle,12165
+Corentin Cariou,Porte de la Villette,12161
 Les Sablons,Porte Maillot,12142
-Bastille,Bréguet - Sabin,12076
-Courcelles,Monceau,12044
-Bonne-Nouvelle,Strasbourg - Saint-Denis,11994
-Belleville,Pyrénées,11989
-Michel-Ange - Molitor,Porte d'Auteuil,11868
-Chardon-Lagache,Michel-Ange - Auteuil,11805
-Chevaleret,Quai de la Gare,11785
-Chardon-Lagache,Église d'Auteuil,11753
-Hoche,Porte de Pantin,11750
-Nation,Pont de Levallois - Bécon,11747
-Parmentier,République,11575
-Boulogne - Jean Jaurès,Porte d'Auteuil,11545
-Gaîté,Pernety,11517
-Gare d'Austerlitz,Jussieu,11427
-Riquet,Stalingrad,11392
-Notre-Dame-de-Lorette,Trinité - d'Estienne d'Orves,11275
-Chevaleret,Nationale,11261
-Aubervilliers - Pantin - Quatre Chemins,Porte de la Villette,11205
-Barbara,Mairie de Montrouge,11108
-Opéra,Pyramides,11073
-Porte Dauphine,Victor Hugo,11068
-Brochant,Porte de Clichy,11063
-Vaugirard,Volontaires,11042
-Europe,Villiers,10854
-Place de Clichy,Rome,10827
-République,Strasbourg - Saint-Denis,10816
-Dupleix,La Motte-Picquet - Grenelle,10798
-Bréguet - Sabin,Richard-Lenoir,10765
-Les Halles,Étienne Marcel,10761
-Mairie d'Ivry,Pierre et Marie Curie,10758
-Porte de Clignancourt,Porte des Lilas,10742
-Gabriel Péri,Les Agnettes,10700
-Villejuif - Léo Lagrange,Villejuif - Paul Vaillant-Couturier,10536
-Marcadet - Poissonniers,Simplon,10381
-Bérault,Saint-Mandé,10366
-Jourdain,Pyrénées,10338
-Havre - Caumartin,Opéra,10264
-Barbès - Rochechouart,Gare du Nord,10225
-Billancourt,Marcel Sembat,10134
-Hoche,Église de Pantin,10051
-Créteil - L'Échat,Maisons-Alfort - Les Juilliottes,10031
-Châtillon - Montrouge,Mairie de Saint-Ouen,9967
-Porte de Clignancourt,Simplon,9878
-Notre-Dame-de-Lorette,Saint-Georges,9851
-Bagneux - Lucie Aubrac,Barbara,9843
-Corentin Cariou,Porte de la Villette,9840
-Château de Vincennes,Porte Dauphine,9827
-Passy,Trocadéro,9725
-Crimée,Riquet,9709
-Cambronne,La Motte-Picquet - Grenelle,9702
-Mairie des Lilas,Porte des Lilas,9674
-Assemblée nationale,Concorde,9654
-Malesherbes,Villiers,9612
-Oberkampf,Richard-Lenoir,9585
-Bérault,Château de Vincennes,9581
-Parmentier,Rue Saint-Maur,9526
-Miromesnil,Saint-Philippe du Roule,9443
-Guy Môquet,La Fourche,9437
-Réaumur - Sébastopol,Étienne Marcel,9362
-Corentin Cariou,Crimée,9289
-Château-Landon,Gare de l'Est,9258
-Villejuif - Louis Aragon,Villejuif - Paul Vaillant-Couturier,9207
-Champs-Élysées - Clemenceau,Miromesnil,9163
+Les Halles,Étienne Marcel,12126
+Commerce,Félix Faure,12124
+Hoche,Porte de Pantin,12073
+Mairie de Clichy,Porte de Clichy,12066
+Pereire,Porte de Champerret,11985
+Bolivar,Jaurès,11984
+Le Kremlin-Bicêtre,Maison Blanche,11945
+Alésia,Porte d'Orléans,11913
+Maraîchers,Porte de Montreuil,11878
+Créteil - L'Échat,Maisons-Alfort - Les Juilliottes,11876
+Pigalle,Saint-Georges,11223
+Jourdain,Pyrénées,11023
+Courcelles,Monceau,10936
+La Muette,Ranelagh,10897
+Charles de Gaulle - Étoile,Ternes,10875
+Château d'Eau,Strasbourg - Saint-Denis,10855
+Jussieu,Sully - Morland,10827
+Michel-Ange - Auteuil,Michel-Ange - Molitor,10814
+Père Lachaise,Rue Saint-Maur,10796
+Chardon-Lagache,Michel-Ange - Molitor,10750
+Dupleix,La Motte-Picquet - Grenelle,10644
+Havre - Caumartin,Saint-Lazare,10640
+Réaumur - Sébastopol,Étienne Marcel,10617
+Opéra,Pyramides,10556
+Réaumur - Sébastopol,Strasbourg - Saint-Denis,10435
+Havre - Caumartin,Opéra,10309
+Belleville,Couronnes,10164
+Mabillon,Odéon,10009
+Assemblée nationale,Concorde,9914
+Mabillon,Sèvres - Babylone,9832
+Charles de Gaulle - Étoile,Kléber,9716
+Courcelles,Ternes,9629
+Gambetta,Pelleport,9424
+Carrefour Pleyel,Saint-Denis - Porte de Paris,9382
+Convention,Porte de Versailles,9372
+Marcel Sembat,Porte de Saint-Cloud,9309
+Château d'Eau,Gare de l'Est,9282
+Porte d'Ivry,Porte de Choisy,9182
+Malakoff - Plateau de Vanves,Porte de Vanves,9175
+Aubervilliers - Pantin - Quatre Chemins,Porte de la Villette,9170
 Les Sablons,Pont de Neuilly,9151
-Bolivar,Jaurès,9135
-Bobigny - Pantin - Raymond Queneau,Église de Pantin,9093
-Jourdain,Place des Fêtes,9092
+Porte de Vincennes,Saint-Mandé,9135
+Gabriel Péri,Mairie de Clichy,9130
+Bolivar,Buttes Chaumont,9090
+Boucicaut,Félix Faure,9081
+Louise Michel,Porte de Champerret,9080
 Bercy,Cour Saint-Émilion,9065
-Anatole France,Pont de Levallois - Bécon,9043
-Pernety,Plaisance,8929
-Bagneux - Lucie Aubrac,Bobigny - Pablo Picasso,8901
-Bir-Hakeim,Dupleix,8891
-Pigalle,Saint-Georges,8889
-Pierre et Marie Curie,Porte d'Ivry,8878
-Réaumur - Sébastopol,Strasbourg - Saint-Denis,8842
-Château d'Eau,Strasbourg - Saint-Denis,8837
-Mabillon,Odéon,8831
-Franklin D. Roosevelt,Saint-Philippe du Roule,8786
-Nation,Rue des Boulets,8746
-Bobigny - Pablo Picasso,Bobigny - Pantin - Raymond Queneau,8725
-Mabillon,Sèvres - Babylone,8722
-Les Agnettes,Les Courtilles,8658
-Gare du Nord,Stalingrad,8645
-Belleville,Couronnes,8592
-Père Lachaise,Rue Saint-Maur,8461
-Bir-Hakeim,Passy,8391
-Convention,Vaugirard,8325
-Marcadet - Poissonniers,Marx Dormoy,8320
-Brochant,Saint-Denis - Université,8174
-Porte d'Italie,Villejuif - Louis Aragon,8064
-Châtillon - Montrouge,Malakoff - Rue Étienne-Dolet,8001
-Nation,Picpus,7982
-Créteil - L'Échat,Créteil - Université,7954
-Porte d'Ivry,Porte de Choisy,7753
-Champs-Élysées - Clemenceau,Invalides,7728
-Cambronne,Sèvres - Lecourbe,7571
-Billancourt,Pont de Sèvres,7526
-Malesherbes,Wagram,7471
-Porte d'Italie,Porte de Choisy,7468
-Château d'Eau,Gare de l'Est,7468
-Château-Landon,Louis Blanc,7283
-Bolivar,Buttes Chaumont,7193
-Ménilmontant,Père Lachaise,7080
-Danube,Place des Fêtes,7056
-Assemblée nationale,Solférino,7053
-Plaisance,Porte de Vanves,6955
-Guy Môquet,Porte de Saint-Ouen,6922
-Oberkampf,Saint-Ambroise,6915
-Charonne,Rue des Boulets,6912
-Couronnes,Ménilmontant,6892
-Les Courtilles,Mairie d'Issy,6868
-Duroc,Vaneau,6866
-Mairie d'Aubervilliers,Mairie des Lilas,6794
-Pasteur,Sèvres - Lecourbe,6752
-Opéra,Quatre-Septembre,6678
-Abbesses,Pigalle,6668
-Anatole France,Louise Michel,6605
-Malakoff - Plateau de Vanves,Malakoff - Rue Étienne-Dolet,6516
-Gare d'Austerlitz,Quai de la Rapée,6395
-Créteil - Préfecture,Créteil - Université,6285
-Convention,Porte de Versailles,6170
+Le Kremlin-Bicêtre,Villejuif - Léo Lagrange,9061
+Nation,Rue des Boulets,9038
+Front Populaire,Porte de la Chapelle,9030
+Hoche,Église de Pantin,9030
+Guy Môquet,La Fourche,8993
+Porte de Montreuil,Robespierre,8981
+Mairie de Montrouge,Porte d'Orléans,8950
+Créteil - L'Échat,Créteil - Université,8943
+Champs-Élysées - Clemenceau,Invalides,8853
+Jasmin,Ranelagh,8813
+Jourdain,Place des Fêtes,8267
+Ménilmontant,Père Lachaise,7974
+Champs-Élysées - Clemenceau,Miromesnil,7950
+Bir-Hakeim,Dupleix,7939
+Couronnes,Ménilmontant,7882
+Oberkampf,Saint-Ambroise,7831
+Passy,Trocadéro,7793
+Boissière,Kléber,7726
+Jasmin,Michel-Ange - Auteuil,7614
+Cluny - La Sorbonne,Odéon,7572
+Abbesses,Pigalle,7416
+Jussieu,Place Monge,7407
+Assemblée nationale,Solférino,7393
+Charonne,Rue des Boulets,7306
+Cambronne,La Motte-Picquet - Grenelle,7179
+Opéra,Quatre-Septembre,7171
+Duroc,Vaneau,6906
+Miromesnil,Saint-Philippe du Roule,6757
+Pelleport,Porte des Lilas,6713
+Sèvres - Babylone,Vaneau,6342
+Corentin Celton,Porte de Versailles,6324
+Basilique de Saint-Denis,Saint-Denis - Porte de Paris,6313
+Nation,Picpus,6311
+Botzaris,Buttes Chaumont,6285
+Boissière,Trocadéro,6249
+Bir-Hakeim,Passy,6197
+Aubervilliers - Pantin - Quatre Chemins,Fort d'Aubervilliers,6189
+Billancourt,Marcel Sembat,6161
+Marcadet - Poissonniers,Simplon,6161
+Malakoff - Plateau de Vanves,Malakoff - Rue Étienne-Dolet,6147
 Esplanade de La Défense,Pont de Neuilly,6145
-Garibaldi,Mairie de Saint-Ouen,6133
+Bérault,Saint-Mandé,6117
+Gambetta,Porte de Bagnolet,6116
+Aimé Césaire,Front Populaire,6101
+Pierre et Marie Curie,Porte d'Ivry,6097
+Boucicaut,Lourmel,6088
+Barbara,Mairie de Montrouge,6063
+Guy Môquet,Porte de Saint-Ouen,6062
+Charles de Gaulle - Étoile,Victor Hugo,6060
 Bibliothèque François-Mitterrand,Cour Saint-Émilion,6043
-Pereire,Wagram,5990
-Sèvres - Babylone,Vaneau,5980
-Bastille,Quai de la Rapée,5953
-Cardinal Lemoine,Jussieu,5880
-Jussieu,Place Monge,5844
-Botzaris,Buttes Chaumont,5680
-Pointe du Lac,Pont de Sèvres,5673
-Malakoff - Plateau de Vanves,Porte de Vanves,5672
-Bel-Air,Picpus,5630
-Corentin Celton,Mairie d'Issy,5541
-Châtelet,Pont Marie,5500
-Créteil - Préfecture,Pointe du Lac,5476
-Charonne,Voltaire,5457
-Bel-Air,Daumesnil,5427
-Botzaris,Danube,5398
-Marx Dormoy,Porte de la Chapelle,5379
-Bastille,Chemin Vert,5339
-Les Gobelins,Place d'Italie,5302
-Chaussée d'Antin - La Fayette,Havre - Caumartin,5250
-Pereire,Porte de Champerret,5246
-Louise Michel,Porte de Champerret,5235
-Basilique de Saint-Denis,Saint-Denis - Université,5189
-Louis Blanc,Stalingrad,5179
-Saint-Ambroise,Voltaire,5027
-Corentin Celton,Porte de Versailles,4844
-Rue du Bac,Solférino,4784
-Garibaldi,Porte de Saint-Ouen,4689
-Bourse,Quatre-Septembre,4669
-Rennes,Sèvres - Babylone,4566
-Cluny - La Sorbonne,Odéon,4550
-Châtelet,Louvre - Rivoli,4310
-Abbesses,Lamarck - Caulaincourt,4286
-Jaurès,Louis Blanc,4218
-Carrefour Pleyel,Mairie de Saint-Ouen,4209
-Rue du Bac,Sèvres - Babylone,4176
-Censier - Daubenton,Place Monge,4175
-Chemin Vert,Saint-Sébastien - Froissart,3925
-Réaumur - Sébastopol,Sentier,3864
-Cardinal Lemoine,Maubert - Mutualité,3864
-Aimé Césaire,Mairie d'Aubervilliers,3764
-Concorde,Tuileries,3698
-Filles du Calvaire,République,3689
-Censier - Daubenton,Les Gobelins,3636
-Louvre - Rivoli,Palais-Royal - Musée du Louvre,3543
-Front Populaire,Porte de la Chapelle,3316
-Bastille,Ledru-Rollin,3275
-Bourse,Sentier,3201
-Palais-Royal - Musée du Louvre,Tuileries,3179
-Gambetta,Porte de Bagnolet,3097
+Anatole France,Louise Michel,6032
+Bobigny - Pantin - Raymond Queneau,Église de Pantin,6028
+Gabriel Péri,Les Agnettes,6016
+Villejuif - Léo Lagrange,Villejuif - Paul Vaillant-Couturier,6014
+Michel-Ange - Auteuil,Porte d'Auteuil,5978
+Créteil - Préfecture,Créteil - Université,5970
+Croix de Chavaux,Robespierre,5908
+Charonne,Voltaire,5827
+Franklin D. Roosevelt,Saint-Philippe du Roule,5640
+Gare d'Austerlitz,Jussieu,5617
+Saint-Ambroise,Voltaire,5415
+Place des Fêtes,Télégraphe,5271
+Cambronne,Sèvres - Lecourbe,5228
+Rue du Bac,Solférino,5226
+Bastille,Chemin Vert,5157
+Botzaris,Place des Fêtes,5155
+Bourse,Quatre-Septembre,5140
+Cluny - La Sorbonne,Maubert - Mutualité,5004
+Cardinal Lemoine,Jussieu,4994
+Brochant,Porte de Clichy,4980
+Censier - Daubenton,Place Monge,4962
+Rennes,Sèvres - Babylone,4900
+Château-Landon,Gare de l'Est,4779
+Garibaldi,Mairie de Saint-Ouen,4739
+Rue du Bac,Sèvres - Babylone,4682
+Abbesses,Lamarck - Caulaincourt,4644
+Pasteur,Sèvres - Lecourbe,4261
+Bel-Air,Picpus,4209
+Châtelet,Louvre - Rivoli,4139
+Concorde,Tuileries,4056
+Bel-Air,Daumesnil,3990
+Réaumur - Sébastopol,Sentier,3897
+Filles du Calvaire,République,3871
+Palais-Royal - Musée du Louvre,Tuileries,3845
+Louvre - Rivoli,Palais-Royal - Musée du Louvre,3778
+Chemin Vert,Saint-Sébastien - Froissart,3639
+Bourse,Sentier,3576
+Bastille,Ledru-Rollin,3541
+Place des Fêtes,Pré-Saint-Gervais,3531
+Brochant,La Fourche,3435
+Cardinal Lemoine,Maubert - Mutualité,3354
+Censier - Daubenton,Les Gobelins,3227
+Porte des Lilas,Télégraphe,3220
+Garibaldi,Porte de Saint-Ouen,3211
+Chaussée d'Antin - La Fayette,Havre - Caumartin,3184
+Basilique de Saint-Denis,Saint-Denis - Université,3165
+Porte de Clignancourt,Simplon,3144
+Châtillon - Montrouge,Malakoff - Rue Étienne-Dolet,3138
+Balard,Lourmel,3136
+Corentin Celton,Mairie d'Issy,3131
+Boulogne - Jean Jaurès,Michel-Ange - Molitor,3129
+Billancourt,Pont de Sèvres,3107
+Aimé Césaire,Mairie d'Aubervilliers,3104
+Fort d'Aubervilliers,La Courneuve - 8 Mai 1945,3089
+Les Gobelins,Place d'Italie,3081
 Esplanade de La Défense,La Défense,3077
-Gallieni,Gambetta,3019
-Montparnasse - Bienvenüe,Notre-Dame-des-Champs,2990
+Porte Dauphine,Victor Hugo,3075
+Villejuif - Louis Aragon,Villejuif - Paul Vaillant-Couturier,3069
+Bagneux - Lucie Aubrac,Barbara,3064
+Les Agnettes,Les Courtilles,3054
+Mairie d'Ivry,Pierre et Marie Curie,3041
+Gallieni,Porte de Bagnolet,3032
+Bérault,Château de Vincennes,3024
+Créteil - Préfecture,Pointe du Lac,3015
+Anatole France,Pont de Levallois - Bécon,3012
+Bobigny - Pablo Picasso,Bobigny - Pantin - Raymond Queneau,3010
+Boulogne - Jean Jaurès,Boulogne - Pont de Saint-Cloud,3007
+Boulogne - Jean Jaurès,Porte d'Auteuil,2997
 Bibliothèque François-Mitterrand,Olympiades,2971
-Aimé Césaire,Front Populaire,2919
-Faidherbe - Chaligny,Reuilly - Diderot,2803
-Filles du Calvaire,Saint-Sébastien - Froissart,2756
-Jules Joffrin,Lamarck - Caulaincourt,2692
-Notre-Dame-des-Champs,Rennes,2682
-Basilique de Saint-Denis,Saint-Denis - Porte de Paris,2667
-Pont Marie,Sully - Morland,2652
-Falguière,Montparnasse - Bienvenüe,2602
-Jules Joffrin,Marcadet - Poissonniers,2429
-Havre - Caumartin,Saint-Augustin,2355
-Edgar Quinet,Montparnasse - Bienvenüe,2322
-Hôtel de Ville,Saint-Paul,2318
-Palais-Royal - Musée du Louvre,Pyramides,2213
-Cluny - La Sorbonne,Maubert - Mutualité,2204
-Miromesnil,Saint-Augustin,2084
-Arts et Métiers,Temple,2083
-Châtelet,Pont-Neuf,1987
-Arts et Métiers,Réaumur - Sébastopol,1777
-Faidherbe - Chaligny,Ledru-Rollin,1663
-Bastille,Saint-Paul,1242
-Carrefour Pleyel,Saint-Denis - Porte de Paris,1226
-Palais-Royal - Musée du Louvre,Pont-Neuf,1186
-République,Temple,978
-Jussieu,Sully - Morland,678
-Edgar Quinet,Raspail,629
-Falguière,Pasteur,447
-Chaussée d'Antin - La Fayette,Richelieu - Drouot,338
-Gallieni,Porte de Bagnolet,13
+Mairie des Lilas,Porte des Lilas,2962
+Hôtel de Ville,Saint-Paul,2957
+Croix de Chavaux,Mairie de Montreuil,2949
+Notre-Dame-des-Champs,Rennes,2848
+Falguière,Montparnasse - Bienvenüe,2771
+Botzaris,Danube,2724
+Montparnasse - Bienvenüe,Notre-Dame-des-Champs,2680
+Havre - Caumartin,Saint-Augustin,2555
+Faidherbe - Chaligny,Reuilly - Diderot,2537
+Edgar Quinet,Montparnasse - Bienvenüe,2530
+Jules Joffrin,Lamarck - Caulaincourt,2530
+Château-Landon,Louis Blanc,2388
+Filles du Calvaire,Saint-Sébastien - Froissart,2306
+Palais-Royal - Musée du Louvre,Pyramides,2240
+Arts et Métiers,Temple,2194
+Miromesnil,Saint-Augustin,2064
+Châtelet,Pont-Neuf,1773
+Jules Joffrin,Marcadet - Poissonniers,1681
+Arts et Métiers,Réaumur - Sébastopol,1678
+Bastille,Saint-Paul,1627
+Palais-Royal - Musée du Louvre,Pont-Neuf,1400
+Faidherbe - Chaligny,Ledru-Rollin,1339
+Danube,Pré-Saint-Gervais,1146
+République,Temple,867
+Louis Blanc,Stalingrad,721
+Jaurès,Louis Blanc,596
+Edgar Quinet,Raspail,421
+Chaussée d'Antin - La Fayette,Richelieu - Drouot,332
+Falguière,Pasteur,278

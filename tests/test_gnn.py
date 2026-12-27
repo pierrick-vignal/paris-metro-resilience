@@ -11,8 +11,16 @@ from gnn.model import PathGNN
 
 def test_graph_size():
     G = load_graph()
-    assert (G.number_of_nodes(), G.number_of_edges()) == (307, 377)
+    assert (G.number_of_nodes(), G.number_of_edges()) == (307, 365)
     assert nx.is_connected(G)
+
+
+def test_wrong_connections_are_removed():
+    G = load_graph()
+    assert not G.has_edge("Pointe du Lac", "Pont de Sèvres")
+    assert not G.has_edge("Villejuif - Louis Aragon", "Porte d'Italie")
+    assert G.has_edge("Maison Blanche", "Porte d'Italie")
+    assert G.has_edge("La Fourche", "Brochant")
 
 
 def test_degrade_keeps_graph_connected_and_removes_edges():
@@ -23,7 +31,7 @@ def test_degrade_keeps_graph_connected_and_removes_edges():
 
 
 def test_bypassable_edge_count_matches_readme():
-    assert len(bypassable_edges(load_graph())) == 368
+    assert len(bypassable_edges(load_graph())) == 252
 
 
 def test_label_matches_networkx_shortest_paths():
