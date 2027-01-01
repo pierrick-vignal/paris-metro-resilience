@@ -1,4 +1,4 @@
-"""Build the README figures (bar charts only: the GPS file has inconsistent coordinates, so no geographic map) from the CSV files in data/ and results/.
+"""Build the README figures (bar charts only, no geographic map) from the CSV files in data/ and results/.
 
 Run from the repository root:  python scripts/make_figures.py
 """

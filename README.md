@@ -149,6 +149,7 @@ jupyter notebook Main.ipynb
 ## Fixes since the challenge version
 
 - **Metro map** (December 2026): false connections removed, see [Correcting the metro map](#correcting-the-metro-map).
+- **GPS file**: Malesherbes was placed in the town of the same name, 63 km from the centre of Paris. Its position is corrected; the results use a fixed distance per connection and do not change.
 - **Station flows**: a passenger who crossed a station was counted twice, once per connection.
 - **Connections without a detour** are now measured. The first version left them out, although they are the most serious closures.
 - **Last section**: the code read the GPS file instead of the metro map (`KeyError: 'vers Station'`). The graph is now built from `plan_du_metro.csv`, and it is no longer rebuilt right after the removals (which cancelled them).
@@ -165,7 +166,7 @@ jupyter notebook Main.ipynb
 - Percentage differences are very large for edges with a low initial flow (several thousand % at most), so averages should be read with care.
 - **The map was corrected by hand** from the public metro map. It covers the network of the challenge file, without later extensions (line 14 stops at Olympiades, for example).
 - Only one edge is removed at a time: the cumulative effect of simultaneous failures is not captured.
-- The GPS file has inconsistent coordinates for some stations (for example Malesherbes), so the README shows bar charts and no geographic map.
+- The README shows bar charts only, no geographic map.
 - With `USE_POSITIONS=True`, stations without GPS coordinates are ignored.
 - **The original GNN could not be recovered** (trained model of 226 MB lost, code no longer ran). It was rebuilt from scratch in [`gnn/`](gnn); on this small graph it improves on a static baseline for disrupted pairs but stays below exact BFS/Dijkstra (see [`gnn/README.md`](gnn/README.md)).
 - Energy impact (Green AI part of the challenge, GAIA platform) is not included.
